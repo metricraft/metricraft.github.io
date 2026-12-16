@@ -1,1 +1,3 @@
-# metricraft.github.io
+# MetriCraft
+
+Website of MetriCraft: https://metricraft.github.io/
